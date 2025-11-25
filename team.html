@@ -1,0 +1,713 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Team - NexaCore | Meet the Experts</title>
+    <meta name="description" content="Meet the talented team behind NexaCore's success. Our diverse group of experts is dedicated to delivering exceptional results.">
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Preloader -->
+    <div class="preloader" id="preloader">
+        <div class="spinner"></div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="container">
+            <div class="nav-wrapper">
+                <a href="index.html" class="logo">
+                    <i class="fas fa-cube"></i>
+                    <span>NexaCore</span>
+                </a>
+                
+                <ul class="nav-menu" id="navMenu">
+                    <li><a href="index.html" class="nav-link">Home</a></li>
+                    <li><a href="about.html" class="nav-link">About</a></li>
+                    <li><a href="services.html" class="nav-link">Services</a></li>
+                    <li><a href="portfolio.html" class="nav-link">Portfolio</a></li>
+                    <li><a href="team.html" class="nav-link active">Team</a></li>
+                    <li><a href="blog.html" class="nav-link">Blog</a></li>
+                    <li><a href="contact.html" class="nav-link">Contact</a></li>
+                </ul>
+
+                <div class="nav-actions">
+                    <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">
+                        <i class="fas fa-moon"></i>
+                    </button>
+                    <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <div class="page-header-content" data-aos="fade-up">
+                <h1>Meet Our Team</h1>
+                <p>Talented professionals driving innovation and excellence</p>
+                <nav class="breadcrumb">
+                    <a href="index.html">Home</a>
+                    <span>/</span>
+                    <span>Team</span>
+                </nav>
+            </div>
+        </div>
+    </section>
+
+    <!-- Team Stats -->
+    <section class="team-stats">
+        <div class="container">
+            <div class="stats-grid">
+                <div class="stat-card-team" data-aos="fade-up" data-aos-delay="100">
+                    <div class="stat-icon-team">
+                        <i class="fas fa-users"></i>
+                    </div>
+                    <h3 class="stat-number" data-target="50">0</h3>
+                    <p>Team Members</p>
+                </div>
+
+                <div class="stat-card-team" data-aos="fade-up" data-aos-delay="200">
+                    <div class="stat-icon-team">
+                        <i class="fas fa-globe-americas"></i>
+                    </div>
+                    <h3 class="stat-number" data-target="15">0</h3>
+                    <p>Countries</p>
+                </div>
+
+                <div class="stat-card-team" data-aos="fade-up" data-aos-delay="300">
+                    <div class="stat-icon-team">
+                        <i class="fas fa-award"></i>
+                    </div>
+                    <h3 class="stat-number" data-target="25">0</h3>
+                    <p>Years Combined Experience</p>
+                </div>
+
+                <div class="stat-card-team" data-aos="fade-up" data-aos-delay="400">
+                    <div class="stat-icon-team">
+                        <i class="fas fa-trophy"></i>
+                    </div>
+                    <h3 class="stat-number" data-target="40">0</h3>
+                    <p>Industry Awards</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Leadership Team -->
+    <section class="leadership-section">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <span class="section-badge">Leadership</span>
+                <h2 class="section-title">Our Leadership Team</h2>
+                <p class="section-description">Visionary leaders guiding NexaCore to new heights</p>
+            </div>
+
+            <div class="leadership-grid">
+                <!-- Leader 1 -->
+                <div class="team-card leadership-card" data-aos="fade-up" data-aos-delay="100" onclick="openTeamModal(1)">
+                    <div class="team-card-image">
+                        <img src="https://i.pravatar.cc/400?img=12" alt="Sarah Johnson">
+                        <div class="team-card-overlay">
+                            <div class="team-social">
+                                <a href="#" onclick="event.stopPropagation()"><i class="fab fa-linkedin"></i></a>
+                                <a href="#" onclick="event.stopPropagation()"><i class="fab fa-twitter"></i></a>
+                                <a href="#" onclick="event.stopPropagation()"><i class="fas fa-envelope"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="team-card-content">
+                        <h3>Sarah Johnson</h3>
+                        <p class="team-role">Chief Executive Officer</p>
+                        <p class="team-bio">Visionary leader with 15+ years in tech innovation and business strategy.</p>
+                        <button class="view-profile-btn">
+                            <i class="fas fa-user"></i> View Profile
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Leader 2 -->
+                <div class="team-card leadership-card" data-aos="fade-up" data-aos-delay="200" onclick="openTeamModal(2)">
+                    <div class="team-card-image">
+                        <img src="https://i.pravatar.cc/400?img=33" alt="Michael Chen">
+                        <div class="team-card-overlay">
+                            <div class="team-social">
+                                <a href="#" onclick="event.stopPropagation()"><i class="fab fa-linkedin"></i></a>
+                                <a href="#" onclick="event.stopPropagation()"><i class="fab fa-twitter"></i></a>
+                                <a href="#" onclick="event.stopPropagation()"><i class="fas fa-envelope"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="team-card-content">
+                        <h3>Michael Chen</h3>
+                        <p class="team-role">Chief Technology Officer</p>
+                        <p class="team-bio">Technology expert passionate about AI, cloud computing, and innovation.</p>
+                        <button class="view-profile-btn">
+                            <i class="fas fa-user"></i> View Profile
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Leader 3 -->
+                <div class="team-card leadership-card" data-aos="fade-up" data-aos-delay="300" onclick="openTeamModal(3)">
+                    <div class="team-card-image">
+                        <img src="https://i.pravatar.cc/400?img=5" alt="Emily Rodriguez">
+                        <div class="team-card-overlay">
+                            <div class="team-social">
+                                <a href="#" onclick="event.stopPropagation()"><i class="fab fa-linkedin"></i></a>
+                                <a href="#" onclick="event.stopPropagation()"><i class="fab fa-twitter"></i></a>
+                                <a href="#" onclick="event.stopPropagation()"><i class="fas fa-envelope"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="team-card-content">
+                        <h3>Emily Rodriguez</h3>
+                        <p class="team-role">Chief Operations Officer</p>
+                        <p class="team-bio">Operations specialist ensuring seamless delivery and client satisfaction.</p>
+                        <button class="view-profile-btn">
+                            <i class="fas fa-user"></i> View Profile
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Department Tabs -->
+    <section class="departments-section">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <span class="section-badge">Our Departments</span>
+                <h2 class="section-title">Meet the Teams</h2>
+                <p class="section-description">Specialized experts across different domains</p>
+            </div>
+
+            <!-- Department Tabs -->
+            <div class="department-tabs" data-aos="fade-up">
+                <button class="department-tab active" data-department="development">
+                    <i class="fas fa-code"></i>
+                    Development
+                </button>
+                <button class="department-tab" data-department="design">
+                    <i class="fas fa-palette"></i>
+                    Design
+                </button>
+                <button class="department-tab" data-department="marketing">
+                    <i class="fas fa-bullhorn"></i>
+                    Marketing
+                </button>
+                <button class="department-tab" data-department="support">
+                    <i class="fas fa-headset"></i>
+                    Support
+                </button>
+            </div>
+
+            <!-- Development Team -->
+            <div class="department-content active" id="development">
+                <div class="team-grid">
+                    <div class="team-card" data-aos="fade-up" data-aos-delay="100" onclick="openTeamModal(4)">
+                        <div class="team-card-image">
+                            <img src="https://i.pravatar.cc/400?img=68" alt="David Park">
+                            <div class="team-card-overlay">
+                                <div class="team-social">
+                                    <a href="#" onclick="event.stopPropagation()"><i class="fab fa-linkedin"></i></a>
+                                    <a href="#" onclick="event.stopPropagation()"><i class="fab fa-github"></i></a>
+                                    <a href="#" onclick="event.stopPropagation()"><i class="fas fa-envelope"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="team-card-content">
+                            <h3>David Park</h3>
+                            <p class="team-role">Senior Full Stack Developer</p>
+                            <div class="team-skills">
+                                <span class="skill-tag">React</span>
+                                <span class="skill-tag">Node.js</span>
+                                <span class="skill-tag">AWS</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="team-card" data-aos="fade-up" data-aos-delay="200" onclick="openTeamModal(5)">
+                        <div class="team-card-image">
+                            <img src="https://i.pravatar.cc/400?img=14" alt="Jessica Lee">
+                            <div class="team-card-overlay">
+                                <div class="team-social">
+                                    <a href="#" onclick="event.stopPropagation()"><i class="fab fa-linkedin"></i></a>
+                                    <a href="#" onclick="event.stopPropagation()"><i class="fab fa-github"></i></a>
+                                    <a href="#" onclick="event.stopPropagation()"><i class="fas fa-envelope"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="team-card-content">
+                            <h3>Jessica Lee</h3>
+                            <p class="team-role">Mobile App Developer</p>
+                            <div class="team-skills">
+                                <span class="skill-tag">React Native</span>
+                                <span class="skill-tag">Flutter</span>
+                                <span class="skill-tag">iOS</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="team-card" data-aos="fade-up" data-aos-delay="300" onclick="openTeamModal(6)">
+                        <div class="team-card-image">
+                            <img src="https://i.pravatar.cc/400?img=15" alt="Robert Taylor">
+                            <div class="team-card-overlay">
+                                <div class="team-social">
+                                    <a href="#" onclick="event.stopPropagation()"><i class="fab fa-linkedin"></i></a>
+                                    <a href="#" onclick="event.stopPropagation()"><i class="fab fa-github"></i></a>
+                                    <a href="#" onclick="event.stopPropagation()"><i class="fas fa-envelope"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="team-card-content">
+                            <h3>Robert Taylor</h3>
+                            <p class="team-role">DevOps Engineer</p>
+                            <div class="team-skills">
+                                <span class="skill-tag">Docker</span>
+                                <span class="skill-tag">Kubernetes</span>
+                                <span class="skill-tag">CI/CD</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="team-card" data-aos="fade-up" data-aos-delay="400" onclick="openTeamModal(7)">
+                        <div class="team-card-image">
+                            <img src="https://i.pravatar.cc/400?img=20" alt="Lisa Wang">
+                            <div class="team-card-overlay">
+                                <div class="team-social">
+                                    <a href="#" onclick="event.stopPropagation()"><i class="fab fa-linkedin"></i></a>
+                                    <a href="#" onclick="event.stopPropagation()"><i class="fab fa-github"></i></a>
+                                    <a href="#" onclick="event.stopPropagation()"><i class="fas fa-envelope"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="team-card-content">
+                            <h3>Lisa Wang</h3>
+                            <p class="team-role">Backend Developer</p>
+                            <div class="team-skills">
+                                <span class="skill-tag">Python</span>
+                                <span class="skill-tag">Django</span>
+                                <span class="skill-tag">PostgreSQL</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Design Team -->
+            <div class="department-content" id="design">
+                <div class="team-grid">
+                    <div class="team-card" data-aos="fade-up" data-aos-delay="100" onclick="openTeamModal(8)">
+                        <div class="team-card-image">
+                            <img src="https://i.pravatar.cc/400?img=27" alt="Alex Turner">
+                            <div class="team-card-overlay">
+                                <div class="team-social">
+                                    <a href="#" onclick="event.stopPropagation()"><i class="fab fa-linkedin"></i></a>
+                                    <a href="#" onclick="event.stopPropagation()"><i class="fab fa-dribbble"></i></a>
+                                    <a href="#" onclick="event.stopPropagation()"><i class="fas fa-envelope"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="team-card-content">
+                            <h3>Alex Turner</h3>
+                            <p class="team-role">Lead UI/UX Designer</p>
+                            <div class="team-skills">
+                                <span class="skill-tag">Figma</span>
+                                <span class="skill-tag">Adobe XD</span>
+                                <span class="skill-tag">Sketch</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="team-card" data-aos="fade-up" data-aos-delay="200" onclick="openTeamModal(9)">
+                        <div class="team-card-image">
+                            <img src="https://i.pravatar.cc/400?img=32" alt="Sophie Martinez">
+                            <div class="team-card-overlay">
+                                <div class="team-social">
+                                    <a href="#" onclick="event.stopPropagation()"><i class="fab fa-linkedin"></i></a>
+                                    <a href="#" onclick="event.stopPropagation()"><i class="fab fa-dribbble"></i></a>
+                                    <a href="#" onclick="event.stopPropagation()"><i class="fas fa-envelope"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="team-card-content">
+                            <h3>Sophie Martinez</h3>
+                            <p class="team-role">Product Designer</p>
+                            <div class="team-skills">
+                                <span class="skill-tag">User Research</span>
+                                <span class="skill-tag">Prototyping</span>
+                                <span class="skill-tag">Design Systems</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="team-card" data-aos="fade-up" data-aos-delay="300" onclick="openTeamModal(10)">
+                        <div class="team-card-image">
+                            <img src="https://i.pravatar.cc/400?img=41" alt="James Wilson">
+                            <div class="team-card-overlay">
+                                <div class="team-social">
+                                    <a href="#" onclick="event.stopPropagation()"><i class="fab fa-linkedin"></i></a>
+                                    <a href="#" onclick="event.stopPropagation()"><i class="fab fa-behance"></i></a>
+                                    <a href="#" onclick="event.stopPropagation()"><i class="fas fa-envelope"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="team-card-content">
+                            <h3>James Wilson</h3>
+                            <p class="team-role">Graphic Designer</p>
+                            <div class="team-skills">
+                                <span class="skill-tag">Illustrator</span>
+                                <span class="skill-tag">Photoshop</span>
+                                <span class="skill-tag">Branding</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="team-card" data-aos="fade-up" data-aos-delay="400" onclick="openTeamModal(11)">
+                        <div class="team-card-image">
+                            <img src="https://i.pravatar.cc/400?img=47" alt="Maria Garcia">
+                            <div class="team-card-overlay">
+                                <div class="team-social">
+                                    <a href="#" onclick="event.stopPropagation()"><i class="fab fa-linkedin"></i></a>
+                                    <a href="#" onclick="event.stopPropagation()"><i class="fab fa-dribbble"></i></a>
+                                    <a href="#" onclick="event.stopPropagation()"><i class="fas fa-envelope"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="team-card-content">
+                            <h3>Maria Garcia</h3>
+                            <p class="team-role">Motion Designer</p>
+                            <div class="team-skills">
+                                <span class="skill-tag">After Effects</span>
+                                <span class="skill-tag">Cinema 4D</span>
+                                <span class="skill-tag">Animation</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Marketing Team -->
+            <div class="department-content" id="marketing">
+                <div class="team-grid">
+                    <div class="team-card" data-aos="fade-up" data-aos-delay="100" onclick="openTeamModal(12)">
+                        <div class="team-card-image">
+                            <img src="https://i.pravatar.cc/400?img=25" alt="Tom Anderson">
+                            <div class="team-card-overlay">
+                                <div class="team-social">
+                                    <a href="#" onclick="event.stopPropagation()"><i class="fab fa-linkedin"></i></a>
+                                    <a href="#" onclick="event.stopPropagation()"><i class="fab fa-twitter"></i></a>
+                                    <a href="#" onclick="event.stopPropagation()"><i class="fas fa-envelope"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="team-card-content">
+                            <h3>Tom Anderson</h3>
+                            <p class="team-role">Marketing Director</p>
+                            <div class="team-skills">
+                                <span class="skill-tag">Strategy</span>
+                                <span class="skill-tag">SEO</span>
+                                <span class="skill-tag">Analytics</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="team-card" data-aos="fade-up" data-aos-delay="200" onclick="openTeamModal(13)">
+                        <div class="team-card-image">
+                            <img src="https://i.pravatar.cc/400?img=38" alt="Rachel Green">
+                            <div class="team-card-overlay">
+                                <div class="team-social">
+                                    <a href="#" onclick="event.stopPropagation()"><i class="fab fa-linkedin"></i></a>
+                                    <a href="#" onclick="event.stopPropagation()"><i class="fab fa-instagram"></i></a>
+                                    <a href="#" onclick="event.stopPropagation()"><i class="fas fa-envelope"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="team-card-content">
+                            <h3>Rachel Green</h3>
+                            <p class="team-role">Social Media Manager</p>
+                            <div class="team-skills">
+                                <span class="skill-tag">Content</span>
+                                <span class="skill-tag">Community</span>
+                                <span class="skill-tag">Engagement</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="team-card" data-aos="fade-up" data-aos-delay="300" onclick="openTeamModal(14)">
+                        <div class="team-card-image">
+                            <img src="https://i.pravatar.cc/400?img=52" alt="Kevin Brown">
+                            <div class="team-card-overlay">
+                                <div class="team-social">
+                                    <a href="#" onclick="event.stopPropagation()"><i class="fab fa-linkedin"></i></a>
+                                    <a href="#" onclick="event.stopPropagation()"><i class="fab fa-twitter"></i></a>
+                                    <a href="#" onclick="event.stopPropagation()"><i class="fas fa-envelope"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="team-card-content">
+                            <h3>Kevin Brown</h3>
+                            <p class="team-role">Content Strategist</p>
+                            <div class="team-skills">
+                                <span class="skill-tag">Copywriting</span>
+                                <span class="skill-tag">Blogging</span>
+                                <span class="skill-tag">SEO</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Support Team -->
+            <div class="department-content" id="support">
+                <div class="team-grid">
+                    <div class="team-card" data-aos="fade-up" data-aos-delay="100" onclick="openTeamModal(15)">
+                        <div class="team-card-image">
+                            <img src="https://i.pravatar.cc/400?img=49" alt="Nina Patel">
+                            <div class="team-card-overlay">
+                                <div class="team-social">
+                                    <a href="#" onclick="event.stopPropagation()"><i class="fab fa-linkedin"></i></a>
+                                    <a href="#" onclick="event.stopPropagation()"><i class="fas fa-envelope"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="team-card-content">
+                            <h3>Nina Patel</h3>
+                            <p class="team-role">Customer Success Lead</p>
+                            <div class="team-skills">
+                                <span class="skill-tag">Support</span>
+                                <span class="skill-tag">Training</span>
+                                <span class="skill-tag">Onboarding</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="team-card" data-aos="fade-up" data-aos-delay="200" onclick="openTeamModal(16)">
+                        <div class="team-card-image">
+                            <img src="https://i.pravatar.cc/400?img=56" alt="Chris Evans">
+                            <div class="team-card-overlay">
+                                <div class="team-social">
+                                    <a href="#" onclick="event.stopPropagation()"><i class="fab fa-linkedin"></i></a>
+                                    <a href="#" onclick="event.stopPropagation()"><i class="fas fa-envelope"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="team-card-content">
+                            <h3>Chris Evans</h3>
+                            <p class="team-role">Technical Support Specialist</p>
+                            <div class="team-skills">
+                                <span class="skill-tag">Troubleshooting</span>
+                                <span class="skill-tag">Documentation</span>
+                                <span class="skill-tag">Training</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="team-card" data-aos="fade-up" data-aos-delay="300" onclick="openTeamModal(17)">
+                        <div class="team-card-image">
+                            <img src="https://i.pravatar.cc/400?img=44" alt="Amanda Clark">
+                            <div class="team-card-overlay">
+                                <div class="team-social">
+                                    <a href="#" onclick="event.stopPropagation()"><i class="fab fa-linkedin"></i></a>
+                                    <a href="#" onclick="event.stopPropagation()"><i class="fas fa-envelope"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="team-card-content">
+                            <h3>Amanda Clark</h3>
+                            <p class="team-role">Quality Assurance Manager</p>
+                            <div class="team-skills">
+                                <span class="skill-tag">Testing</span>
+                                <span class="skill-tag">QA</span>
+                                <span class="skill-tag">Automation</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Team Culture -->
+    <section class="team-culture">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <span class="section-badge">Our Culture</span>
+                <h2 class="section-title">Why Join NexaCore?</h2>
+                <p class="section-description">Experience a workplace that values innovation, growth, and work-life balance</p>
+            </div>
+
+            <div class="culture-grid">
+                <div class="culture-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="culture-icon">
+                        <i class="fas fa-rocket"></i>
+                    </div>
+                    <h3>Innovation First</h3>
+                    <p>Work with cutting-edge technologies and contribute to groundbreaking projects that shape the future.</p>
+                </div>
+
+                <div class="culture-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="culture-icon">
+                        <i class="fas fa-chart-line"></i>
+                    </div>
+                    <h3>Career Growth</h3>
+                    <p>Continuous learning opportunities, mentorship programs, and clear career advancement paths.</p>
+                </div>
+
+                <div class="culture-card" data-aos="fade-up" data-aos-delay="300">
+                    <div class="culture-icon">
+                        <i class="fas fa-balance-scale"></i>
+                    </div>
+                    <h3>Work-Life Balance</h3>
+                    <p>Flexible schedules, remote work options, and unlimited PTO to maintain a healthy balance.</p>
+                </div>
+
+                <div class="culture-card" data-aos="fade-up" data-aos-delay="400">
+                    <div class="culture-icon">
+                        <i class="fas fa-users"></i>
+                    </div>
+                    <h3>Diverse Team</h3>
+                    <p>Inclusive environment celebrating diversity, with team members from 15+ countries worldwide.</p>
+                </div>
+
+                <div class="culture-card" data-aos="fade-up" data-aos-delay="500">
+                    <div class="culture-icon">
+                        <i class="fas fa-gift"></i>
+                    </div>
+                    <h3>Great Benefits</h3>
+                    <p>Competitive salaries, health insurance, stock options, and performance bonuses.</p>
+                </div>
+
+                <div class="culture-card" data-aos="fade-up" data-aos-delay="600">
+                    <div class="culture-icon">
+                        <i class="fas fa-heart"></i>
+                    </div>
+                    <h3>Team Spirit</h3>
+                    <p>Regular team events, celebrations, and activities that build strong relationships.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Join Team CTA -->
+    <section class="join-team-cta">
+        <div class="container">
+            <div class="join-team-content" data-aos="zoom-in">
+                <h2>Ready to Join Our Team?</h2>
+                <p>We're always looking for talented individuals who are passionate about technology and innovation</p>
+                <div class="join-team-buttons">
+                    <a href="contact.html" class="btn btn-light btn-lg">
+                        <i class="fas fa-paper-plane"></i>
+                        Apply Now
+                    </a>
+                    <a href="#" class="btn btn-outline-light btn-lg">
+                        <i class="fas fa-briefcase"></i>
+                        View Open Positions
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Team Member Modal -->
+    <div class="team-modal" id="teamModal">
+        <div class="team-modal-overlay" onclick="closeTeamModal()"></div>
+        <div class="team-modal-content">
+            <button class="modal-close-btn" onclick="closeTeamModal()">
+                <i class="fas fa-times"></i>
+            </button>
+            
+            <div class="modal-body" id="teamModalBody">
+                <!-- Content will be dynamically inserted here -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <a href="index.html" class="footer-logo">
+                        <i class="fas fa-cube"></i>
+                        <span>NexaCore</span>
+                    </a>
+                    <p>Empowering businesses with cutting-edge technology solutions since 2014.</p>
+                    <div class="social-links">
+                        <a href="#" aria-label="Facebook"><i class="fab fa-facebook"></i></a>
+                        <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                        <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                    </div>
+                </div>
+
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="portfolio.html">Portfolio</a></li>
+                        <li><a href="team.html">Our Team</a></li>
+                        <li><a href="blog.html">Blog</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-section">
+                    <h4>Services</h4>
+                    <ul class="footer-links">
+                        <li><a href="services.html">Web Development</a></li>
+                        <li><a href="services.html">Mobile Apps</a></li>
+                        <li><a href="services.html">Cloud Solutions</a></li>
+                        <li><a href="services.html">AI & ML</a></li>
+                        <li><a href="services.html">Cybersecurity</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-section">
+                    <h4>Contact Info</h4>
+                    <ul class="footer-contact">
+                        <li>
+                            <i class="fas fa-map-marker-alt"></i>
+                            <span>123 Business Ave, Suite 100<br>San Francisco, CA 94111</span>
+                        </li>
+                        <li>
+                            <i class="fas fa-phone"></i>
+                            <span>+1 (555) 123-4567</span>
+                        </li>
+                        <li>
+                            <i class="fas fa-envelope"></i>
+                            <span>hello@nexacore.com</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2024 NexaCore. All rights reserved.</p>
+                <div class="footer-bottom-links">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                    <a href="#">Cookie Policy</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button class="back-to-top" id="backToTop" aria-label="Back to top">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <script src="js/main.js"></script>
+    <script src="js/team.js"></script>
+</body>
+</html>

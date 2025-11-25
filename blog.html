@@ -1,0 +1,548 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blog - NexaCore | Insights & Updates</title>
+    <meta name="description" content="Stay updated with the latest trends, insights, and news in technology and business innovation.">
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Preloader -->
+    <div class="preloader" id="preloader">
+        <div class="spinner"></div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="container">
+            <div class="nav-wrapper">
+                <a href="index.html" class="logo">
+                    <i class="fas fa-cube"></i>
+                    <span>NexaCore</span>
+                </a>
+                
+                <ul class="nav-menu" id="navMenu">
+                    <li><a href="index.html" class="nav-link">Home</a></li>
+                    <li><a href="about.html" class="nav-link">About</a></li>
+                    <li><a href="services.html" class="nav-link">Services</a></li>
+                    <li><a href="portfolio.html" class="nav-link">Portfolio</a></li>
+                    <li><a href="team.html" class="nav-link">Team</a></li>
+                    <li><a href="blog.html" class="nav-link active">Blog</a></li>
+                    <li><a href="contact.html" class="nav-link">Contact</a></li>
+                </ul>
+
+                <div class="nav-actions">
+                    <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">
+                        <i class="fas fa-moon"></i>
+                    </button>
+                    <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <div class="page-header-content" data-aos="fade-up">
+                <h1>Our Blog</h1>
+                <p>Insights, trends, and stories from the world of technology</p>
+                <nav class="breadcrumb">
+                    <a href="index.html">Home</a>
+                    <span>/</span>
+                    <span>Blog</span>
+                </nav>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Post -->
+    <section class="featured-post">
+        <div class="container">
+            <div class="featured-post-card" data-aos="fade-up">
+                <div class="featured-post-image">
+                    <img src="https://images.unsplash.com/photo-1677442136019-21780ecad995?w=1200" alt="AI Revolution">
+                    <span class="featured-badge">
+                        <i class="fas fa-star"></i> Featured
+                    </span>
+                </div>
+                <div class="featured-post-content">
+                    <div class="post-meta">
+                        <span class="post-category">Artificial Intelligence</span>
+                        <span class="post-date">
+                            <i class="far fa-calendar"></i> December 15, 2024
+                        </span>
+                        <span class="post-read-time">
+                            <i class="far fa-clock"></i> 8 min read
+                        </span>
+                    </div>
+                    <h2>The AI Revolution: How Machine Learning is Transforming Business</h2>
+                    <p>Discover how artificial intelligence and machine learning are reshaping industries, creating new opportunities, and driving unprecedented innovation across the business landscape.</p>
+                    <div class="post-footer">
+                        <div class="post-author">
+                            <img src="https://i.pravatar.cc/150?img=12" alt="Sarah Johnson">
+                            <div>
+                                <h4>Sarah Johnson</h4>
+                                <p>AI Research Lead</p>
+                            </div>
+                        </div>
+                        <a href="#" class="btn btn-primary">
+                            Read More
+                            <i class="fas fa-arrow-right"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Blog Content Section -->
+    <section class="blog-section">
+        <div class="container">
+            <div class="blog-layout">
+                <!-- Main Content -->
+                <div class="blog-main">
+                    <!-- Category Filters -->
+                    <div class="category-filters" data-aos="fade-up">
+                        <button class="filter-btn active" data-filter="all">
+                            <i class="fas fa-th"></i> All Posts
+                        </button>
+                        <button class="filter-btn" data-filter="technology">
+                            <i class="fas fa-laptop-code"></i> Technology
+                        </button>
+                        <button class="filter-btn" data-filter="business">
+                            <i class="fas fa-briefcase"></i> Business
+                        </button>
+                        <button class="filter-btn" data-filter="design">
+                            <i class="fas fa-palette"></i> Design
+                        </button>
+                        <button class="filter-btn" data-filter="development">
+                            <i class="fas fa-code"></i> Development
+                        </button>
+                    </div>
+
+                    <!-- Blog Grid -->
+                    <div class="blog-grid">
+                        <!-- Blog Post 1 -->
+                        <article class="blog-card" data-category="technology" data-aos="fade-up" data-aos-delay="100">
+                            <div class="blog-card-image">
+                                <img src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?w=600" alt="Cloud Computing">
+                                <span class="blog-card-category">Technology</span>
+                            </div>
+                            <div class="blog-card-content">
+                                <div class="blog-card-meta">
+                                    <span><i class="far fa-calendar"></i> Dec 12, 2024</span>
+                                    <span><i class="far fa-clock"></i> 5 min read</span>
+                                </div>
+                                <h3>Cloud Computing Trends to Watch in 2025</h3>
+                                <p>Explore the emerging trends in cloud technology that will shape the future of business infrastructure and digital transformation.</p>
+                                <div class="blog-card-footer">
+                                    <div class="blog-card-author">
+                                        <img src="https://i.pravatar.cc/150?img=33" alt="Michael Chen">
+                                        <span>Michael Chen</span>
+                                    </div>
+                                    <a href="#" class="read-more">
+                                        Read More <i class="fas fa-arrow-right"></i>
+                                    </a>
+                                </div>
+                            </div>
+                        </article>
+
+                        <!-- Blog Post 2 -->
+                        <article class="blog-card" data-category="business" data-aos="fade-up" data-aos-delay="200">
+                            <div class="blog-card-image">
+                                <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=600" alt="Digital Strategy">
+                                <span class="blog-card-category">Business</span>
+                            </div>
+                            <div class="blog-card-content">
+                                <div class="blog-card-meta">
+                                    <span><i class="far fa-calendar"></i> Dec 10, 2024</span>
+                                    <span><i class="far fa-clock"></i> 6 min read</span>
+                                </div>
+                                <h3>Building a Successful Digital Transformation Strategy</h3>
+                                <p>Learn the essential steps to create and implement a digital transformation strategy that drives real business value.</p>
+                                <div class="blog-card-footer">
+                                    <div class="blog-card-author">
+                                        <img src="https://i.pravatar.cc/150?img=5" alt="Emily Rodriguez">
+                                        <span>Emily Rodriguez</span>
+                                    </div>
+                                    <a href="#" class="read-more">
+                                        Read More <i class="fas fa-arrow-right"></i>
+                                    </a>
+                                </div>
+                            </div>
+                        </article>
+
+                        <!-- Blog Post 3 -->
+                        <article class="blog-card" data-category="design" data-aos="fade-up" data-aos-delay="300">
+                            <div class="blog-card-image">
+                                <img src="https://images.unsplash.com/photo-1561070791-2526d30994b5?w=600" alt="UX Design">
+                                <span class="blog-card-category">Design</span>
+                            </div>
+                            <div class="blog-card-content">
+                                <div class="blog-card-meta">
+                                    <span><i class="far fa-calendar"></i> Dec 8, 2024</span>
+                                    <span><i class="far fa-clock"></i> 7 min read</span>
+                                </div>
+                                <h3>UX Design Principles for Modern Web Applications</h3>
+                                <p>Master the fundamental principles of user experience design to create intuitive and engaging digital products.</p>
+                                <div class="blog-card-footer">
+                                    <div class="blog-card-author">
+                                        <img src="https://i.pravatar.cc/150?img=27" alt="Alex Turner">
+                                        <span>Alex Turner</span>
+                                    </div>
+                                    <a href="#" class="read-more">
+                                        Read More <i class="fas fa-arrow-right"></i>
+                                    </a>
+                                </div>
+                            </div>
+                        </article>
+
+                        <!-- Blog Post 4 -->
+                        <article class="blog-card" data-category="development" data-aos="fade-up" data-aos-delay="100">
+                            <div class="blog-card-image">
+                                <img src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?w=600" alt="Web Development">
+                                <span class="blog-card-category">Development</span>
+                            </div>
+                            <div class="blog-card-content">
+                                <div class="blog-card-meta">
+                                    <span><i class="far fa-calendar"></i> Dec 5, 2024</span>
+                                    <span><i class="far fa-clock"></i> 10 min read</span>
+                                </div>
+                                <h3>Modern JavaScript Frameworks: A Comprehensive Guide</h3>
+                                <p>Compare the latest JavaScript frameworks and learn which one is best suited for your next web development project.</p>
+                                <div class="blog-card-footer">
+                                    <div class="blog-card-author">
+                                        <img src="https://i.pravatar.cc/150?img=68" alt="David Park">
+                                        <span>David Park</span>
+                                    </div>
+                                    <a href="#" class="read-more">
+                                        Read More <i class="fas fa-arrow-right"></i>
+                                    </a>
+                                </div>
+                            </div>
+                        </article>
+
+                        <!-- Blog Post 5 -->
+                        <article class="blog-card" data-category="technology" data-aos="fade-up" data-aos-delay="200">
+                            <div class="blog-card-image">
+                                <img src="https://images.unsplash.com/photo-1563986768609-322da13575f3?w=600" alt="Cybersecurity">
+                                <span class="blog-card-category">Technology</span>
+                            </div>
+                            <div class="blog-card-content">
+                                <div class="blog-card-meta">
+                                    <span><i class="far fa-calendar"></i> Dec 3, 2024</span>
+                                    <span><i class="far fa-clock"></i> 9 min read</span>
+                                </div>
+                                <h3>Cybersecurity Best Practices for 2025</h3>
+                                <p>Protect your business with the latest cybersecurity strategies and tools to combat evolving digital threats.</p>
+                                <div class="blog-card-footer">
+                                    <div class="blog-card-author">
+                                        <img src="https://i.pravatar.cc/150?img=14" alt="Jessica Lee">
+                                        <span>Jessica Lee</span>
+                                    </div>
+                                    <a href="#" class="read-more">
+                                        Read More <i class="fas fa-arrow-right"></i>
+                                    </a>
+                                </div>
+                            </div>
+                        </article>
+
+                        <!-- Blog Post 6 -->
+                        <article class="blog-card" data-category="business" data-aos="fade-up" data-aos-delay="300">
+                            <div class="blog-card-image">
+                                <img src="https://images.unsplash.com/photo-1542744173-8e7e53415bb0?w=600" alt="Remote Work">
+                                <span class="blog-card-category">Business</span>
+                            </div>
+                            <div class="blog-card-content">
+                                <div class="blog-card-meta">
+                                    <span><i class="far fa-calendar"></i> Dec 1, 2024</span>
+                                    <span><i class="far fa-clock"></i> 5 min read</span>
+                                </div>
+                                <h3>The Future of Remote Work and Collaboration</h3>
+                                <p>Discover how remote work technologies are evolving and what it means for the future of business operations.</p>
+                                <div class="blog-card-footer">
+                                    <div class="blog-card-author">
+                                        <img src="https://i.pravatar.cc/150?img=41" alt="Tom Anderson">
+                                        <span>Tom Anderson</span>
+                                    </div>
+                                    <a href="#" class="read-more">
+                                        Read More <i class="fas fa-arrow-right"></i>
+                                    </a>
+                                </div>
+                            </div>
+                        </article>
+                    </div>
+
+                    <!-- Pagination -->
+                    <div class="pagination" data-aos="fade-up">
+                        <button class="pagination-btn" disabled>
+                            <i class="fas fa-chevron-left"></i>
+                        </button>
+                        <button class="pagination-btn active">1</button>
+                        <button class="pagination-btn">2</button>
+                        <button class="pagination-btn">3</button>
+                        <button class="pagination-btn">4</button>
+                        <span class="pagination-dots">...</span>
+                        <button class="pagination-btn">12</button>
+                        <button class="pagination-btn">
+                            <i class="fas fa-chevron-right"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Sidebar -->
+                <aside class="blog-sidebar">
+                    <!-- Search Widget -->
+                    <div class="sidebar-widget" data-aos="fade-up">
+                        <h3 class="widget-title">Search</h3>
+                        <form class="search-form">
+                            <input type="text" placeholder="Search articles..." class="search-input">
+                            <button type="submit" class="search-btn">
+                                <i class="fas fa-search"></i>
+                            </button>
+                        </form>
+                    </div>
+
+                    <!-- Popular Posts Widget -->
+                    <div class="sidebar-widget" data-aos="fade-up" data-aos-delay="100">
+                        <h3 class="widget-title">Popular Posts</h3>
+                        <div class="popular-posts">
+                            <div class="popular-post-item">
+                                <img src="https://images.unsplash.com/photo-1677442136019-21780ecad995?w=100" alt="AI">
+                                <div class="popular-post-content">
+                                    <h4>AI Revolution in Business</h4>
+                                    <span class="popular-post-date">
+                                        <i class="far fa-calendar"></i> Dec 15, 2024
+                                    </span>
+                                </div>
+                            </div>
+                            <div class="popular-post-item">
+                                <img src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?w=100" alt="Cloud">
+                                <div class="popular-post-content">
+                                    <h4>Cloud Computing Trends</h4>
+                                    <span class="popular-post-date">
+                                        <i class="far fa-calendar"></i> Dec 12, 2024
+                                    </span>
+                                </div>
+                            </div>
+                            <div class="popular-post-item">
+                                <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=100" alt="Strategy">
+                                <div class="popular-post-content">
+                                    <h4>Digital Transformation</h4>
+                                    <span class="popular-post-date">
+                                        <i class="far fa-calendar"></i> Dec 10, 2024
+                                    </span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Categories Widget -->
+                    <div class="sidebar-widget" data-aos="fade-up" data-aos-delay="200">
+                        <h3 class="widget-title">Categories</h3>
+                        <ul class="categories-list">
+                            <li>
+                                <a href="#">
+                                    <i class="fas fa-folder"></i> Technology
+                                    <span class="category-count">24</span>
+                                </a>
+                            </li>
+                            <li>
+                                <a href="#">
+                                    <i class="fas fa-folder"></i> Business
+                                    <span class="category-count">18</span>
+                                </a>
+                            </li>
+                            <li>
+                                <a href="#">
+                                    <i class="fas fa-folder"></i> Design
+                                    <span class="category-count">15</span>
+                                </a>
+                            </li>
+                            <li>
+                                <a href="#">
+                                    <i class="fas fa-folder"></i> Development
+                                    <span class="category-count">22</span>
+                                </a>
+                            </li>
+                            <li>
+                                <a href="#">
+                                    <i class="fas fa-folder"></i> Marketing
+                                    <span class="category-count">12</span>
+                                </a>
+                            </li>
+                            <li>
+                                <a href="#">
+                                    <i class="fas fa-folder"></i> Innovation
+                                    <span class="category-count">10</span>
+                                </a>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <!-- Tags Widget -->
+                    <div class="sidebar-widget" data-aos="fade-up" data-aos-delay="300">
+                        <h3 class="widget-title">Popular Tags</h3>
+                        <div class="tags-cloud">
+                            <a href="#" class="tag">AI</a>
+                            <a href="#" class="tag">Cloud</a>
+                            <a href="#" class="tag">JavaScript</a>
+                            <a href="#" class="tag">React</a>
+                            <a href="#" class="tag">UX Design</a>
+                            <a href="#" class="tag">DevOps</a>
+                            <a href="#" class="tag">Cybersecurity</a>
+                            <a href="#" class="tag">Mobile</a>
+                            <a href="#" class="tag">API</a>
+                            <a href="#" class="tag">Machine Learning</a>
+                            <a href="#" class="tag">Blockchain</a>
+                            <a href="#" class="tag">IoT</a>
+                        </div>
+                    </div>
+
+                    <!-- Newsletter Widget -->
+                    <div class="sidebar-widget newsletter-widget" data-aos="fade-up" data-aos-delay="400">
+                        <h3 class="widget-title">Newsletter</h3>
+                        <p>Subscribe to get our latest articles delivered to your inbox.</p>
+                        <form class="newsletter-form">
+                            <input type="email" placeholder="Your email address" required>
+                            <button type="submit" class="btn btn-primary btn-block">
+                                Subscribe
+                                <i class="fas fa-paper-plane"></i>
+                            </button>
+                        </form>
+                    </div>
+
+                    <!-- Social Widget -->
+                    <div class="sidebar-widget" data-aos="fade-up" data-aos-delay="500">
+                        <h3 class="widget-title">Follow Us</h3>
+                        <div class="social-links-widget">
+                            <a href="#" class="social-link facebook">
+                                <i class="fab fa-facebook"></i>
+                                <span>Facebook</span>
+                            </a>
+                            <a href="#" class="social-link twitter">
+                                <i class="fab fa-twitter"></i>
+                                <span>Twitter</span>
+                            </a>
+                            <a href="#" class="social-link linkedin">
+                                <i class="fab fa-linkedin"></i>
+                                <span>LinkedIn</span>
+                            </a>
+                            <a href="#" class="social-link instagram">
+                                <i class="fab fa-instagram"></i>
+                                <span>Instagram</span>
+                            </a>
+                        </div>
+                    </div>
+                </aside>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta">
+        <div class="container">
+            <div class="cta-content" data-aos="zoom-in">
+                <h2>Ready to Transform Your Business?</h2>
+                <p>Let's discuss how we can help you achieve your goals with innovative solutions</p>
+                <div class="cta-buttons">
+                    <a href="contact.html" class="btn btn-light btn-lg">
+                        Start Your Project
+                        <i class="fas fa-rocket"></i>
+                    </a>
+                    <a href="services.html" class="btn btn-outline-light btn-lg">
+                        View Services
+                        <i class="fas fa-briefcase"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <a href="index.html" class="footer-logo">
+                        <i class="fas fa-cube"></i>
+                        <span>NexaCore</span>
+                    </a>
+                    <p>Empowering businesses with cutting-edge technology solutions since 2014.</p>
+                    <div class="social-links">
+                        <a href="#" aria-label="Facebook"><i class="fab fa-facebook"></i></a>
+                        <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                        <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                    </div>
+                </div>
+
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="portfolio.html">Portfolio</a></li>
+                        <li><a href="team.html">Our Team</a></li>
+                        <li><a href="blog.html">Blog</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-section">
+                    <h4>Services</h4>
+                    <ul class="footer-links">
+                        <li><a href="services.html">Web Development</a></li>
+                        <li><a href="services.html">Mobile Apps</a></li>
+                        <li><a href="services.html">Cloud Solutions</a></li>
+                        <li><a href="services.html">AI & ML</a></li>
+                        <li><a href="services.html">Cybersecurity</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-section">
+                    <h4>Contact Info</h4>
+                    <ul class="footer-contact">
+                        <li>
+                            <i class="fas fa-map-marker-alt"></i>
+                            <span>123 Business Ave, Suite 100<br>San Francisco, CA 94111</span>
+                        </li>
+                        <li>
+                            <i class="fas fa-phone"></i>
+                            <span>+1 (555) 123-4567</span>
+                        </li>
+                        <li>
+                            <i class="fas fa-envelope"></i>
+                            <span>hello@nexacore.com</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2024 NexaCore. All rights reserved.</p>
+                <div class="footer-bottom-links">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                    <a href="#">Cookie Policy</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button class="back-to-top" id="backToTop" aria-label="Back to top">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <script src="js/main.js"></script>
+    <script src="js/blog.js"></script>
+</body>
+</html>
